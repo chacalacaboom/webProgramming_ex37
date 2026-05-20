@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Properties of a circle (with radius = 5)</h2>
+<p id="demo"></p>
+
+<script>
+// 1. 計算圓周長：公式 2 * π * r
+function calcCircumfrence(radius) {
+    let circumference = 2 * Math.PI * radius;
+    return "The circumference is " + circumference;
+}
+
+// 2. 計算圓面積：公式 π * r²
+function calcArea(radius) {
+    let area = Math.PI * Math.pow(radius, 2);
+    return "The area is " + area;
+}
+
+// 執行函式並將結果顯示在網頁上
+const r = 5; // 你可以更改這裡的半徑進行測試
+document.getElementById("demo").innerHTML = 
+    calcCircumfrence(r) + "<br>" + calcArea(r);
+</script>
+
+</body>
+</html>
